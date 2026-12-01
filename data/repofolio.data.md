@@ -3,6 +3,24 @@
 Public repositories on GitHub under `daniele-quero`. Source: https://github.com/daniele-quero?tab=repositories.
 Contributions to non-personal repositories are also included (to be searched in https://github.com/daniele-quero).
 
+## pagopa-qa-centralhub-frontend (contributions)
+
+- QA Hub’s Next.js App Router frontend is an internal portal for testing and data quality, with pages for BDD generation, test-run analytics, Jira metrics, data hubs, documentation, and reports.
+- Built with TypeScript, Next.js, and NextAuth; Daniele contributed to NRT/TAS reporting and dashboard analytics.
+- Link: https://github.com/pagopa/pagopa-qa-centralhub-frontend
+
+## pagopa-qa-centralhub-backend (contributions)
+
+- FastAPI backend for QA Hub, providing REST APIs for BDD generation, test-run analytics, Jira metrics, data hubs, and release status.
+- Uses Python, PostgreSQL, Redis, and pytest; Daniele contributed to test-data ingestion, NRT test-run APIs, and revision-result handling.
+- Link: https://github.com/pagopa/pagopa-qa-centralhub-backend
+
+## pagopa-qa (contributions)
+
+- Central PagoPA QA repository for test automation, performance testing, data analysis, operational tooling, experiments, and infrastructure.
+- Combines Java/Spring Boot, Cucumber.js, k6, Python/PySpark, and Terraform; Daniele contributed AI-assets slides and an MCP presentation.
+- Link: https://github.com/pagopa/pagopa-qa
+
 ## rainmeter
 
 - A Rainmeter customization repository containing the `CopilotDayProgress` and `illustro` skin/configuration collections.
