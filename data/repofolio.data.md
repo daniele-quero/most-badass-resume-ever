@@ -23,7 +23,7 @@ Contributions to non-personal repositories are also included (to be searched in 
 
 ## rainmeter
 
-- A Rainmeter customization repository containing the `CopilotDayProgress` and `illustro` skin/configuration collections.
+- A Rainmeter customization repository containing skin/configuration collections.
 - Uses PowerShell and Lua, with the repository organised as installable Rainmeter skin folders and project guidance in `AGENTS.md`.
 - Link: https://github.com/daniele-quero/rainmeter
 
